@@ -1,0 +1,12 @@
+livekit-agents==1.2.6
+livekit-plugins-openai==1.2.6
+livekit-plugins-silero>=0.1.0
+livekit-plugins-noise-cancellation==0.2.5
+python-dotenv==1.0.1
+openai>=1.51.2  # Allow newer versions
+torch==2.6.0
+numpy==2.1.1
+sounddevice==0.5.1
+aiohttp==3.12.14
+protobuf==5.28.2
+opencv-python==4.10.0.84
